@@ -66,4 +66,11 @@
          <variableId>abfc02ef-ad20-40e0-8817-0b5fe955f4a1</variableId>
       </variableLink>
    </testCaseLink>
+   <testCaseLink>
+      <guid>ec0e4e1f-5baa-4929-9f43-11531465ef78</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/Test Case MaxE checkout</testCaseId>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
+   </testCaseLink>
 </TestSuiteEntity>
